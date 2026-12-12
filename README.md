@@ -1,226 +1,109 @@
-<div align="center">
+ <div align="center">
 
-<img src="./banner-animated.svg" alt="Vijayakrishna R. – AI Developer · Full-Stack Engineer" width="100%" />
+<img src="./banner-animated.svg" alt="Vijayakrishna R. | AI Engineer & Full-Stack Developer" width="100%" />
 
-<br><br>
+<br/><br/>
 
-<a href="https://github.com/VIJAYAKRISHNA7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/vijayakrishnaramesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-&nbsp;
-<a href="mailto:rvkvijayakrishna0714@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-</div>
-
-<br>
-
-## 👨‍💻 About Me
-
-👋 **Hey, I'm Vijayakrishna**, working as a **Full-Stack Developer**.
-
-I build practical products with **Generative AI, LLMs, React and scalable backends**, from idea and architecture to AI integration and deployment.
-
-### ⚡ Recently working with
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<a href="https://github.com/VIJAYAKRISHNA7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+ 
+<a href="https://www.linkedin.com/in/vijayakrishnaramesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+ 
+<a href="mailto:rvkvijayakrishna0714@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
-<br>
+<br/>
 
----
-
-<br>
-
-## 📊 GitHub Analytics
+📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VIJAYAKRISHNA7&theme=tokyonight" width="100%" alt="GitHub profile stats" />
+Contribution Activity
 
-<br><br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VIJAYAKRISHNA7&theme=tokyonight" width="100%" alt="GitHub contribution heatmap and activity" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VIJAYAKRISHNA7&theme=tokyonight" width="49%" alt="Top languages by repo" />
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=VIJAYAKRISHNA7&theme=tokyonight" width="49%" alt="Top languages by commit" />
+<br/><br/>
 
-<br><br>
+GitHub Statistics
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VIJAYAKRISHNA7&theme=tokyonight" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VIJAYAKRISHNA7&theme=tokyonight" width="49%" alt="GitHub statistics" />
 &nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=VIJAYAKRISHNA7&theme=tokyonight&utcOffset=5.5" width="49%" alt="Productive time" />
 
-<br><br>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=VIJAYAKRISHNA7&theme=tokyonight&hide_border=true" width="60%" alt="Streak stats" />
+Contribution Streak
+
+<img src="https://streak-stats.demolab.com/?user=VIJAYAKRISHNA7&theme=tokyonight&hide_border=true" width="65%" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+💻 Top Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIJAYAKRISHNA7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=600" width="75%" alt="Top programming languages" />
 
 </div>
 
-<br>
+<br/>
 
----
-
-<br>
-
-## 🛠️ Tech Stack
+🧠 AI & LLM Engineering
 
 <div align="center">
 
-### 🎨 Frontend
-<img src="https://skillicons.dev/icons?i=react,js,html,css,vite,tailwind" alt="Frontend" />
-
-<br>
-
-### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,java" alt="Backend" />
-
-<br>
-
-### 🗄️ Database & Cloud
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,aws" alt="Database and cloud" />
-
-<br>
-
-### 🧠 AI & LLM
-<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-<img src="https://img.shields.io/badge/LLM-6C63FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-6C63FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-4285F4?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RAG-00A8E8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Embeddings-009688?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Vector_Databases-7952B3?style=for-the-badge" />
 <img src="https://img.shields.io/badge/AI_Agents-7C4DFF?style=for-the-badge" />
-
-<br>
-
-### ✨ AI Coding Tools
-<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Windsurf-0B100F?style=for-the-badge&logo=windsurf&logoColor=white" />
-<img src="https://img.shields.io/badge/Lovable-E8478B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
-<img src="https://img.shields.io/badge/Antigravity-1A73E8?style=for-the-badge&logo=google&logoColor=white" />
-
-<br>
-
-### 🖌️ Design
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Stitch-8E24AA?style=for-the-badge&logo=google&logoColor=white" />
-
-<br>
-
-### 🧪 API & Testing
-<img src="https://img.shields.io/badge/Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-
-<br>
-
-### 🧰 Dev Tools
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux" alt="Dev tools" />
+<img src="https://img.shields.io/badge/LLM_Integration-FF9800?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
 
 </div>
 
-<br>
+<br/>
 
----
-
-<br>
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 VJShopify
-Full-stack e-commerce platform with product management and authentication.
-
-`React` `Node.js` `Express` `MongoDB`
-
-<a href="https://vjshopify.netlify.app/"><img src="https://img.shields.io/badge/LIVE_PROJECT-6C63FF?style=for-the-badge" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 GetUpBro
-Personal productivity and habit tracker with dashboards.
-
-`React` `Vite` `Tailwind CSS`
-
-<a href="https://getupbro.netlify.app/"><img src="https://img.shields.io/badge/LIVE_PROJECT-00A8E8?style=for-the-badge" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 LLM Bot Management SaaS
-Internal platform to manage AI bots, data and workflows.
-
-`Python` `AI` `Data Visualization`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 Authentication System
-Protected routes and token-based authorization, frontend to backend.
-
-`React` `Node.js` `JWT` `REST API`
-
-</td>
-</tr>
-</table>
-
-<br>
-
----
-
-<br>
-
-## 📚 Currently Learning
+💻 Full-Stack Development
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Advanced_JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Core_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/System_Design-6C63FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI_Agents-7C4DFF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Cloud_Deployment-00B894?style=for-the-badge" />
+🎨 Frontend
 
-<br><br>
+<img src="https://skillicons.dev/icons?i=react,js,html,css,vite,tailwind" alt="Frontend technologies" />
 
-**Build → Ship → Learn → Improve** ⚡
+<br/><br/>
+
+⚙️ Backend
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,java" alt="Backend technologies" />
+
+<br/><br/>
+
+🗄️ Database
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Database technologies" />
+
+<br/><br/>
+
+☁️ Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,gitlab,linux" alt="Cloud and DevOps technologies" />
+
+<br/><br/>
+
+🧪 API Development & Testing
+
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 
 </div>
 
-<br>
-
----
-
-<br>
-
-## 🗺️ My Roadmap
+<br/>
 
 <div align="center">
 
-<img src="./roadmap.svg" width="100%" alt="My roadmap: Foundation, Full-Stack, AI Engineering, Cloud and Scale, Ship AI Products" />
+⚡ Build · Learn · Engineer · Evolve
 
-</div>
-
-<br>
-
----
-
-<br>
-
-## 💬 Words to Build By
-
-<div align="center">
-
-<img src="./quotes.svg" width="100%" alt="Rotating developer quotes" />
+AI Engineering | LLMs | Full-Stack Development
 
 </div>
